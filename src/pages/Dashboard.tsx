@@ -35,9 +35,9 @@ export function Dashboard() {
       <div className="mt-6 grid gap-6 lg:grid-cols-3">
         <div className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-card)] p-6 lg:col-span-2">
           <h2 className="mb-6 text-sm font-semibold">Leads by Month</h2>
-          <div className="flex h-40 items-end gap-4">
+          <div className="flex h-40 gap-4">
             {monthlyLeads.map((m) => (
-              <div key={m.month} className="flex flex-1 flex-col items-center gap-2">
+              <div key={m.month} className="flex h-full flex-1 flex-col items-center justify-end gap-2">
                 <div
                   className="w-full rounded-t-md bg-[var(--color-accent)]"
                   style={{ height: `${(m.count / maxMonthly) * 100}%` }}
